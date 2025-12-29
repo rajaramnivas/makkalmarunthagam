@@ -1,0 +1,143 @@
+.checkout-page {
+  padding: 20px;
+}
+
+.checkout-page h1 {
+  margin-bottom: 30px;
+  color: #2c5f2d;
+}
+
+.checkout-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+}
+
+.checkout-form-section .card {
+  margin-bottom: 20px;
+}
+
+.checkout-form-section h2 {
+  margin-bottom: 20px;
+  color: #2c5f2d;
+  font-size: 24px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.payment-options {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.payment-option {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.payment-option:hover {
+  border-color: #28a745;
+  background-color: #f8f9fa;
+}
+
+.payment-option input[type="radio"] {
+  margin-right: 10px;
+}
+
+.payment-option input[type="radio"]:checked + span {
+  font-weight: bold;
+  color: #28a745;
+}
+
+.order-summary-section {
+  position: sticky;
+  top: 20px;
+  height: fit-content;
+}
+
+.order-summary-section h2 {
+  margin-bottom: 20px;
+  color: #2c5f2d;
+  font-size: 24px;
+}
+
+.order-items {
+  margin-bottom: 20px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.order-item {
+  display: grid;
+  grid-template-columns: 60px 1fr auto;
+  gap: 15px;
+  padding: 15px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.order-item img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.order-item-info h4 {
+  font-size: 16px;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.order-item-info p {
+  font-size: 14px;
+  color: #666;
+}
+
+.order-item-total {
+  font-weight: bold;
+  color: #28a745;
+}
+
+.summary-calculations {
+  padding-top: 20px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  font-size: 16px;
+}
+
+.summary-row.total {
+  font-size: 22px;
+  font-weight: bold;
+  color: #2c5f2d;
+  padding-top: 20px;
+  margin-top: 10px;
+  border-top: 2px solid #2c5f2d;
+}
+
+@media (max-width: 768px) {
+  .checkout-content {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .order-summary-section {
+    position: static;
+  }
+}
